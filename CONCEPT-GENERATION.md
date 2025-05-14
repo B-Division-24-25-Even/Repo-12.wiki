@@ -19,3 +19,13 @@
 | 3         | Draw pattern on surface             | ![Paper](link-to-image11)        | ![Salt](link-to-image12) | ![Sand](link-to-image13) | ![Cardboard Sheet](link-to-image14) |                     |
 | 4         | Indication After Completion         | ![LED Indicator](link-to-image15) | ![Sound Indicator](link-to-image16) | ![Neon LED](link-to-image17) | ![Sound Indicator](link-to-image18) | ![Bluetooth Indicator](link-to-image19) |
 
+# Concept Design
+
+| **Serial No.** | **Subfunctions**                           | **Concept 1**          | **Concept 2**               | **Concept 3**         | **Concept 4**               | **Concept 5**         |
+|----------------|--------------------------------------------|-------------------------|-----------------------------|-----------------------|-----------------------------|-----------------------|
+| 1              | Sense the material.                       | IR-Sensor               | Optical Sensor             | Magnetic Sensor       | Force/Pressure Sensors     | Proximity Sensor      |
+| 2              | Adjust the position of drawing instrument. | Four-Bar Linkage        | Rotatory Arm               | Gear Systems          | Wheels Mechanism           | Four-Bar Linkage      |
+| 3              | Draw pattern on surface.                  | Paper                   | Salt                       | Paper                 | Cardboard Sheet            | Sand                 |
+| 4              | Completion.                               | Beep Sound              | Bluetooth Indicator Phone  | Sound Indicator       | Neon Indicator             | LED Indicator         |
+
+
