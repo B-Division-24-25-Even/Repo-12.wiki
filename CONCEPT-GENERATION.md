@@ -28,4 +28,32 @@
 | 3              | Draw pattern on surface.                  | Paper                   | Salt                       | Paper                 | Cardboard Sheet            | Sand                 |
 | 4              | Completion.                               | Beep Sound              | Bluetooth Indicator Phone  | Sound Indicator       | Neon Indicator             | LED Indicator         |
 
+# Function Tree 
+
+```mermaid
+flowchart TD
+    A[Pattern Printing Bot]:::mainTitle
+    
+    A --> B[Input Sensing Unit]:::greenNode
+    A --> C[Pattern Drawing]:::greenNode
+    A --> D[Design Output]:::greenNode
+    
+    B --> E[Sense the Surface]:::orangeNode
+    
+    C --> F[Place Tool]:::orangeNode
+    F --> G[Align Tool Movement]:::orangeNode
+    G --> H[Start Drawing]:::orangeNode
+    
+    D --> I[ON/OFF Unit]:::orangeNode
+    I --> J[Alert After Completion]:::orangeNode
+
+    %% Define the styles
+    classDef mainTitle fill:#C1DAFF,stroke:#000000,stroke-width:2px,font-weight:bold;
+    classDef greenNode fill:#D6F5D6,stroke:#6AA84F,stroke-width:2px;
+    classDef orangeNode fill:#FFE6CC,stroke:#E69138,stroke-width:2px;
+
+
+
+
+
 
