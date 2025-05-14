@@ -9,12 +9,13 @@
 | 3       |                                  | Draw pattern on surface                    |
 | 4       |                                  | Indication after Completion                |
 
-# Conceptual Design Options
+# Morphological Chart
 
-| Subfunctions                    | Means 1                           | Means 2                  | Means 3                | Means 4                      | Means 5                 |
-|---------------------------------|-----------------------------------|--------------------------|------------------------|------------------------------|-------------------------|
-| **Sense the material**          | ![Proximity Sensor](link-to-image1) | ![Optical Sensor](link-to-image2) | ![IR Sensors](link-to-image3) | ![Magnetic Sensor](link-to-image4) | ![Force Sensor](link-to-image5) |
-| **Adjust the position of drawing instrument** | ![Four-Bar Linkage](link-to-image6) | ![Rotary Arm Mechanism](link-to-image7) | ![Wheels Mechanism](link-to-image8) | ![XY Gantry System](link-to-image9) | ![Gear System](link-to-image10) |
-| **Draw pattern on surface**     | ![Paper](link-to-image11)         | ![Salt](link-to-image12) | ![Sand](link-to-image13) | ![Cardboard Sheet](link-to-image14) |                       |
-| **Indication After Completion** | ![LED Indicator](link-to-image15) | ![Sound Indicator](link-to-image16) | ![Neon LED](link-to-image17) | ![Bluetooth Indicator](link-to-image18) |                     |
+| **Sl No** | **Subfunctions**                     | **Means 1**                     | **Means 2**             | **Means 3**           | **Means 4**                | **Means 5**           |
+|-----------|--------------------------------------|----------------------------------|-------------------------|-----------------------|----------------------------|-----------------------|
+| 1         | Sense the material                  | [Proximity Sensor]![image](https://github.com/user-attachments/assets/35588620-3479-41fa-8f01-110ae8977124)| [Optical Sensor]![image](https://github.com/user-attachments/assets/d60848bf-e34f-45a1-a4be-5dc9e5b1791d)| [IR Sensor]![image](https://github.com/user-attachments/assets/323ee6a0-eebb-4e2c-8ecd-83b1135352a9)
+ | ![Magnetic Sensor](link-to-image4) | ![Force Sensor](link-to-image5) |
+| 2         | Adjust the position of drawing instrument | ![Four-Bar Linkage](link-to-image6) | ![Rotary Arm](link-to-image7) | ![Wheels Mechanism](link-to-image8) | ![XY Gantry System](link-to-image9) | ![Gear System](link-to-image10) |
+| 3         | Draw pattern on surface             | ![Paper](link-to-image11)        | ![Salt](link-to-image12) | ![Sand](link-to-image13) | ![Cardboard Sheet](link-to-image14) |                     |
+| 4         | Indication After Completion         | ![LED Indicator](link-to-image15) | ![Sound Indicator](link-to-image16) | ![Neon LED](link-to-image17) | ![Sound Indicator](link-to-image18) | ![Bluetooth Indicator](link-to-image19) |
 
