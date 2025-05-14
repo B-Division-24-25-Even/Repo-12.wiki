@@ -9,56 +9,12 @@
 | 3       |                                  | Draw pattern on surface                    |
 | 4       |                                  | Indication after Completion                |
 
-<h3>MORPHOLOGICAL CHART</h3>
+# Conceptual Design Options
 
-<table border="1">
-  <thead>
-    <tr>
-      <th>Sl No</th>
-      <th>Subfunctions</th>
-      <th>Means 1</th>
-      <th>Means 2</th>
-      <th>Means 3</th>
-      <th>Means 4</th>
-      <th>Means 5</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1</td>
-      <td>Sense the material</td>
-      <td><img src="URL_TO_PROXIMITY_SENSOR" width="80"><br>Proximity Sensor</td>
-      <td><img src="URL_TO_OPTICAL_SENSOR" width="80"><br>Optical Sensor</td>
-      <td><img src="URL_TO_IR_SENSOR" width="80"><br>IR Sensor</td>
-      <td><img src="URL_TO_MAGNETIC_SENSOR" width="80"><br>Magnetic Sensor</td>
-      <td><img src="URL_TO_FORCE_SENSOR" width="80"><br>Force Sensor</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>Adjust position of instrument</td>
-      <td><img src="URL_TO_4BAR_LINKAGE" width="80"><br>Four-Bar Linkage</td>
-      <td><img src="URL_TO_ROTATORY_ARM" width="80"><br>Rotatory Arm</td>
-      <td><img src="URL_TO_WHEELS_MECHANISM" width="80"><br>Wheels Mechanism</td>
-      <td><img src="URL_TO_XY_GANTRY" width="80"><br>XY Gantry-System</td>
-      <td><img src="URL_TO_GEAR_SYSTEM" width="80"><br>Gear System</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Draw pattern on surface</td>
-      <td><img src="URL_TO_PAPER" width="80"><br>Paper</td>
-      <td><img src="URL_TO_SALT" width="80"><br>Salt</td>
-      <td><img src="URL_TO_SAND" width="80"><br>Sand</td>
-      <td><img src="URL_TO_CARDBOARD" width="80"><br>Cardboard Sheet</td>
-      <td><img src="URL_TO_EMPTY" width="80"><br>—</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Indication after completion</td>
-      <td><img src="URL_TO_LED_INDICATOR" width="80"><br>LED Indicator</td>
-      <td><img src="URL_TO_SOUND_INDICATOR1" width="80"><br>Sound Indicator</td>
-      <td><img src="URL_TO_NEON_LED" width="80"><br>Neon LED Indicator</td>
-      <td><img src="URL_TO_SOUND_INDICATOR2" width="80"><br>Sound Indicator</td>
-      <td><img src="URL_TO_BLUETOOTH_INDICATOR" width="80"><br>Bluetooth Indicator</td>
-    </tr>
-  </tbody>
-</table>
+| Subfunctions                    | Means 1                           | Means 2                  | Means 3                | Means 4                      | Means 5                 |
+|---------------------------------|-----------------------------------|--------------------------|------------------------|------------------------------|-------------------------|
+| **Sense the material**          | ![Proximity Sensor](link-to-image1) | ![Optical Sensor](link-to-image2) | ![IR Sensors](link-to-image3) | ![Magnetic Sensor](link-to-image4) | ![Force Sensor](link-to-image5) |
+| **Adjust the position of drawing instrument** | ![Four-Bar Linkage](link-to-image6) | ![Rotary Arm Mechanism](link-to-image7) | ![Wheels Mechanism](link-to-image8) | ![XY Gantry System](link-to-image9) | ![Gear System](link-to-image10) |
+| **Draw pattern on surface**     | ![Paper](link-to-image11)         | ![Salt](link-to-image12) | ![Sand](link-to-image13) | ![Cardboard Sheet](link-to-image14) |                       |
+| **Indication After Completion** | ![LED Indicator](link-to-image15) | ![Sound Indicator](link-to-image16) | ![Neon LED](link-to-image17) | ![Bluetooth Indicator](link-to-image18) |                     |
+
